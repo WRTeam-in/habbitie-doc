@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-developers/local-testing" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.2">
+<title data-rh="true">Local full-stack testing | Habbitie Documentation</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://wrteam-in.github.io/img/logo.svg"><meta data-rh="true" name="twitter:image" content="https://wrteam-in.github.io/img/logo.svg"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Local full-stack testing | Habbitie Documentation"><meta data-rh="true" name="description" content="Run the admin, the API and the app together on one computer before you rent a server. Needs PHP 8.4 (with the pdo_sqlite extension) on your computer; the admin uses an SQLite file locally, so no MySQL is required."><meta data-rh="true" property="og:description" content="Run the admin, the API and the app together on one computer before you rent a server. Needs PHP 8.4 (with the pdo_sqlite extension) on your computer; the admin uses an SQLite file locally, so no MySQL is required."><link data-rh="true" rel="icon" href="../../img/favicon.png"><link rel="stylesheet" href="../../assets/css/styles.e86499fe.css">
+
+
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="../../index.html"><div class="navbar__logo"><img src="../../img/logo.svg" alt="Habbitie logo" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="../../img/logo.svg" alt="Habbitie logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">Habbitie</b></a><a class="navbar__item navbar__link" href="../introduction.html">Getting started</a><a class="navbar__item navbar__link" href="../admin-setup/installation/prerequisites.html">Admin</a><a class="navbar__item navbar__link" href="../app-setup/setup/prerequisites.html">App</a><a class="navbar__item navbar__link" href="../features.html">Features</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="folder-structure.html">Developers</a><a class="navbar__item navbar__link" href="../changelog.html">Changelog</a><a class="navbar__item navbar__link" href="../faqs.html">FAQs</a><a class="navbar__item navbar__link" href="../support.html">Support</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="navbarSearchContainer_Bca1"></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="folder-structure.html"><span class="linkLabel_WmDU">Folder structure</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" href="local-testing.html"><span class="linkLabel_WmDU">Local full-stack testing</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="automated-tests.html"><span class="linkLabel_WmDU">Automated tests</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="credits.html"><span class="linkLabel_WmDU">Credits and licences</span></a></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="../../index.html"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">Local full-stack testing</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Local full-stack testing</h1></header><p>Run the admin, the API and the app together on one computer before you rent a server. Needs PHP 8.4 (with the <code>pdo_sqlite</code> extension) on your computer; the admin uses an SQLite file locally, so no MySQL is required.</p>
+<ol>
+<li class="">
+<p>In <code>Habbitie_Admin</code>, create the configuration and an empty database file:</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">cp .env.example .env            # Windows: copy .env.example .env</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">php artisan key:generate</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">touch database/database.sqlite  # Windows: type nul &gt; database\database.sqlite</span><br></div></code></pre></div></div>
+</li>
+<li class="">
+<p>Load the demo data, close the installer for this copy, and start the server and the scheduler (two terminals):</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">php artisan migrate:fresh --seed</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">php artisan habbitie:mark-installed</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">php artisan serve --host=0.0.0.0 --port=8000</span><br></div></code></pre></div></div>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain">php artisan schedule:work</span><br></div></code></pre></div></div>
+<p>✅ <strong>Result:</strong> <code>http://127.0.0.1:8000</code> shows the admin login; sign in with <code>admin@habbitie.test</code> / <code>password</code>.</p>
+</li>
+<li class="">
+<p>Run the app against it (debug builds allow plain <code>http://</code>):</p>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#393A34"><span class="token plain"># Android emulator (the PC is 10.0.2.2 from the emulator)</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">flutter run --dart-define=BACKEND_MODE=server --dart-define=API_BASE_URL=http://10.0.2.2:8000</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain" style="display:inline-block"></span><br></div><div class="token-line" style="color:#393A34"><span class="token plain"># Android phone over USB (maps the phone&#x27;s localhost to the PC)</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">adb reverse tcp:8000 tcp:8000</span><br></div><div class="token-line" style="color:#393A34"><span class="token plain">flutter run --dart-define=BACKEND_MODE=server --dart-define=API_BASE_URL=http://localhost:8000</span><br></div></code></pre></div></div>
+</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Feature</th><th>Works locally?</th></tr></thead><tbody><tr><td>Admin, content, users, dashboard, settings</td><td>✅ Yes</td></tr><tr><td>Guest → sign up → verify email → login, forgot password</td><td>✅ Yes — without <a class="" href="../admin-setup/configuration/firebase-sign-in.html">Firebase sign-in</a> emails are written to <code>storage/logs/laravel.log</code>, open the link from there; with it, Firebase sends real emails to the address you sign up with</td></tr><tr><td>Sync across two devices (emulator + phone)</td><td>✅ Yes</td></tr><tr><td>Local → Server switch</td><td>✅ Yes — run with <code>BACKEND_MODE=local</code>, add data, run again with <code>server</code></td></tr><tr><td>Admin content in the app, force update, maintenance</td><td>✅ Yes</td></tr><tr><td>AI coach</td><td>✅ Sample answers (the demo seed turns AI demo mode on); real answers once a key is saved in <strong>Settings › AI</strong></td></tr><tr><td>Push notifications</td><td>Yes, once Firebase is set up (<a class="" href="../admin-setup/configuration/firebase-push.html">how</a>)</td></tr><tr><td>Google sign-in</td><td>Yes, once set up — through <a class="" href="../admin-setup/configuration/firebase-sign-in.html">Firebase</a> if the app has Firebase files, otherwise with <a class="" href="../admin-setup/configuration/google-sign-in.html">client ids alone</a></td></tr><tr><td>Purchases</td><td>Paywall, limits and admin grants work; real store purchases need the store accounts and a store-installed build</td></tr><tr><td>Store notifications (Play RTDN, App Store Server Notifications)</td><td>No — Google and Apple can&#x27;t reach your computer; test on a live server</td></tr><tr><td>Apple sign-in, iOS</td><td>Needs a Mac, an iPhone and an Apple Developer account</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="suggested-checklist">Suggested checklist<a href="#suggested-checklist" class="hash-link" aria-label="Direct link to Suggested checklist" title="Direct link to Suggested checklist" translate="no">​</a></h3>
+<ul>
+<li class="">Fresh app in server mode → a guest user appears in <strong>Users</strong>.</li>
+<li class="">Skip login → setup wizard → habits; then sign up and verify → same habits, no duplicates.</li>
+<li class="">Log in on a second device → habits arrive; a check-in on one shows on the other after resume or pull-to-refresh.</li>
+<li class="">Airplane mode on one device: edits work offline and sync when back online.</li>
+<li class="">Log out → the device is empty; log back in → data returns.</li>
+<li class="">Delete account → the user disappears from the admin; the web page <code>/account-deletion</code> works.</li>
+<li class="">Edit a template, onboarding slide, page and app settings → relaunch the app → changes show; an offline relaunch still shows the cached copy.</li>
+<li class="">Raise <strong>Minimum app version</strong>: a dismissible prompt; with <strong>Force update</strong>: a blocking screen. <strong>Maintenance mode</strong> on → blocking screen; off → Try again continues.</li>
+<li class="">Free limits: the 8th habit opens the paywall (the free plan is 7 habits); <strong>Grant Premium</strong> in the admin → limits lift after resume.</li>
+<li class="">AI: a habit from text, goal → plan, chat; the quota message after the free limit.</li>
+<li class="">Ban a user in the admin → the app shows the suspended message and signs out.</li>
+</ul></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="folder-structure.html"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Folder structure</div></a><a class="pagination-nav__link pagination-nav__link--next" href="automated-tests.html"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">Automated tests</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#suggested-checklist" class="table-of-contents__link toc-highlight">Suggested checklist</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Documentation</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="../introduction.html">Introduction</a></li><li class="footer__item"><a class="footer__link-item" href="../admin-setup/installation/prerequisites.html">Install the admin</a></li><li class="footer__item"><a class="footer__link-item" href="../app-setup/setup/prerequisites.html">Set up the app</a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Help</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="../faqs.html">FAQs</a></li><li class="footer__item"><a class="footer__link-item" href="../support.html">Support</a></li><li class="footer__item"><a href="https://codecanyon.net/downloads" target="_blank" rel="noopener noreferrer" class="footer__link-item">Rate Habbitie<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">WRTeam</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://wrteam.in" target="_blank" rel="noopener noreferrer" class="footer__link-item">Website<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://marketplace.wrteam.in" target="_blank" rel="noopener noreferrer" class="footer__link-item">Marketplace<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2026 WRTeam. Habbitie v1.0.0.</div></div></div></footer></div>
+</body>
+</html>

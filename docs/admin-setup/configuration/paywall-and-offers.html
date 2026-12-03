@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-admin-setup/configuration/paywall-and-offers" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.2">
+<title data-rh="true">Paywall tests, win-back offers and plans | Habbitie Documentation</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://wrteam-in.github.io/img/logo.svg"><meta data-rh="true" name="twitter:image" content="https://wrteam-in.github.io/img/logo.svg"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Paywall tests, win-back offers and plans | Habbitie Documentation"><meta data-rh="true" name="description" content="Tools to sell Premium better, all under Monetization in the sidebar:"><meta data-rh="true" property="og:description" content="Tools to sell Premium better, all under Monetization in the sidebar:"><link data-rh="true" rel="icon" href="../../../img/favicon.png"><link rel="stylesheet" href="../../../assets/css/styles.e86499fe.css">
+
+
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="../../../index.html"><div class="navbar__logo"><img src="../../../img/logo.svg" alt="Habbitie logo" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="../../../img/logo.svg" alt="Habbitie logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">Habbitie</b></a><a class="navbar__item navbar__link" href="../../introduction.html">Getting started</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="../installation/prerequisites.html">Admin</a><a class="navbar__item navbar__link" href="../../app-setup/setup/prerequisites.html">App</a><a class="navbar__item navbar__link" href="../../features.html">Features</a><a class="navbar__item navbar__link" href="../../developers/folder-structure.html">Developers</a><a class="navbar__item navbar__link" href="../../changelog.html">Changelog</a><a class="navbar__item navbar__link" href="../../faqs.html">FAQs</a><a class="navbar__item navbar__link" href="../../support.html">Support</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="navbarSearchContainer_Bca1"></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="true" href="../installation/prerequisites.html"><span class="categoryLinkLabel_W154">Installation</span></a></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="../installation/prerequisites.html"><span class="linkLabel_WmDU">Before you start</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="../installation/installation-cpanel.html"><span class="linkLabel_WmDU">Install on shared hosting (cPanel, Hostinger)</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="../installation/installation-vps.html"><span class="linkLabel_WmDU">Install on a VPS (Ubuntu + Nginx)</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="../installation/installer-wizard.html"><span class="linkLabel_WmDU">The web installer</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="../installation/cron-job.html"><span class="linkLabel_WmDU">Cron job and queue</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="../installation/storage-link.html"><span class="linkLabel_WmDU">Uploads and the storage link</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="../installation/email-smtp.html"><span class="linkLabel_WmDU">Email (SMTP)</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="../installation/https.html"><span class="linkLabel_WmDU">HTTPS</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="../installation/first-login.html"><span class="linkLabel_WmDU">First login and tour</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="../installation/env-reference.html"><span class="linkLabel_WmDU">.env reference</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="../installation/updating.html"><span class="linkLabel_WmDU">Updating the admin</span></a></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret menu__link--active" role="button" aria-expanded="true" href="firebase-push.html"><span class="categoryLinkLabel_W154">Configuration</span></a></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="firebase-push.html"><span class="linkLabel_WmDU">Firebase push notifications</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="google-play-billing.html"><span class="linkLabel_WmDU">Google Play subscriptions</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="app-store-billing.html"><span class="linkLabel_WmDU">App Store subscriptions</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="testing-purchases.html"><span class="linkLabel_WmDU">Testing purchases</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="ai-providers.html"><span class="linkLabel_WmDU">AI coach (AI providers)</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="firebase-sign-in.html"><span class="linkLabel_WmDU">Firebase sign-in (email, Google, Apple)</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="google-sign-in.html"><span class="linkLabel_WmDU">Google sign-in</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="apple-sign-in.html"><span class="linkLabel_WmDU">Sign in with Apple</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="purchase-code.html"><span class="linkLabel_WmDU">Purchase code &amp; license</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="admob-ads.html"><span class="linkLabel_WmDU">AdMob ads</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="challenges.html"><span class="linkLabel_WmDU">Challenges</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="languages.html"><span class="linkLabel_WmDU">Languages and app translations</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="growth.html"><span class="linkLabel_WmDU">Growth: trial, invites and rewarded ads</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="engagement.html"><span class="linkLabel_WmDU">Engagement: messages, push audiences and ratings</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="paywall-and-offers.html"><span class="linkLabel_WmDU">Paywall tests, win-back offers and plans</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="insights.html"><span class="linkLabel_WmDU">Insights: revenue and retention</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="admins-and-roles.html"><span class="linkLabel_WmDU">Admins and roles</span></a></li></ul></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="../../../index.html"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><span class="breadcrumbs__link">Configuration</span></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">Paywall tests, win-back offers and plans</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Paywall tests, win-back offers and plans</h1></header><p>Tools to sell Premium better, all under <strong>Monetization</strong> in the sidebar:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Feature</th><th>Where</th><th>What it does</th></tr></thead><tbody><tr><td><a href="#plans" class="">Plan name, badge and trial</a></td><td><strong>Monetization › Plans</strong></td><td>What each plan card on the paywall says</td></tr><tr><td><a href="#paywall-tests" class="">Paywall tests</a></td><td><strong>Monetization › Paywall tests</strong></td><td>Show other paywall texts or plan orders to a share of accounts and compare sales</td></tr><tr><td><a href="#winback-offers" class="">Win-back offers</a></td><td><strong>Monetization › Win-back offers</strong></td><td>A store discount on the paywall for people whose subscription ended recently</td></tr><tr><td><a href="#csv-exports" class="">CSV exports</a></td><td><strong>Users</strong>, <strong>Monetization › Purchases</strong></td><td>Download the lists for a spreadsheet</td></tr></tbody></table>
+<div class="theme-admonition theme-admonition-info admonition_xJq3 alert alert--info"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 14 16"><path fill-rule="evenodd" d="M7 2.3c3.14 0 5.7 2.56 5.7 5.7s-2.56 5.7-5.7 5.7A5.71 5.71 0 0 1 1.3 8c0-3.14 2.56-5.7 5.7-5.7zM7 1C3.14 1 0 4.14 0 8s3.14 7 7 7 7-3.14 7-7-3.14-7-7-7zm1 3H6v5h2V4zm0 6H6v2h2v-2z"></path></svg></span>Server mode only</div><div class="admonitionContent_BuS1"><p>Paywall tests and win-back offers need the admin panel. In local mode the paywall shows the plans of <code>assets/config/monetization.json</code> (see <a class="" href="../../app-setup/customise/plans-and-limits.html">Plans and free limits</a>), with the same name, badge and trial fields.</p></div></div>
+<p>Store products, prices and the stores&#x27; keys are set up first: see <a class="" href="google-play-billing.html">Google Play subscriptions</a> and <a class="" href="app-store-billing.html">App Store subscriptions</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="plans">Plan name, badge and trial length<a href="#plans" class="hash-link" aria-label="Direct link to Plan name, badge and trial length" title="Direct link to Plan name, badge and trial length" translate="no">​</a></h2>
+<p><strong>Monetization › Plans › New plan</strong> (or click a plan) has three fields that only change what the paywall <strong>says</strong>. The price, the renewal and who may get a trial always come from the store product.</p>
+<p><img decoding="async" loading="lazy" alt="Edit plan: name, badge, free trial and store products" src="../../../assets/images/admin-plan-form-311be45038ace87dacafbff57e4a4a83.png" width="1440" height="900" class="img_ev3q"></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Field</th><th>On the paywall</th><th>Default</th></tr></thead><tbody><tr><td><strong>Name</strong></td><td>The plan card&#x27;s title, e.g. <em>Yearly</em> (one tab per language, up to 40 characters).</td><td>Required</td></tr><tr><td><strong>Badge</strong></td><td>A short pill on the card, e.g. <em>Best value</em> (up to 24 characters).</td><td>Empty: none, except the <strong>Highlighted</strong> plan, which shows &quot;Best value&quot;</td></tr><tr><td><strong>Free trial</strong></td><td>The card&#x27;s caption, e.g. &quot;7-day free trial&quot; or &quot;1-month free trial&quot;. Choices: <strong>No free trial</strong>, 3 days, 7 days, 14 days, 1 month, 2 months, 3 months.</td><td>No free trial</td></tr><tr><td><strong>Highlighted</strong></td><td>The plan is preselected and emphasized. Only one plan can be highlighted.</td><td>Off</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="plan-trial">How the trial shows<a href="#plan-trial" class="hash-link" aria-label="Direct link to How the trial shows" title="Direct link to How the trial shows" translate="no">​</a></h3>
+<p>When the store says the user may start a trial, the card shows the store&#x27;s trial and the buy button reads <strong>Start Free Trial</strong>, with the trial in the renewal terms under it. Otherwise the card shows the trial you chose here. Set the <strong>same</strong> trial on the product in Play Console and App Store Connect: the store runs the trial and offers it only to people who never had one. Stores allow 3 days or more; for a shorter free Premium period use <a class="" href="growth.html#reverse-trial">Growth › Reverse trial</a>.</p>
+<p>Changes reach the app the next time it starts.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="paywall-tests">Paywall tests<a href="#paywall-tests" class="hash-link" aria-label="Direct link to Paywall tests" title="Direct link to Paywall tests" translate="no">​</a></h2>
+<p>Show a different paywall to a share of accounts and see which sells better. Every account always sees the same paywall. People in no variant see the <strong>default paywall</strong> (the control): your plans and the app&#x27;s own texts.</p>
+<p><img decoding="async" loading="lazy" alt="Monetization › Paywall tests: variants and their results" src="../../../assets/images/admin-paywall-tests-7ee54599575971d3a9daaedcf855fe25.png" width="1440" height="900" class="img_ev3q"></p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="add-variant">Add a variant<a href="#add-variant" class="hash-link" aria-label="Direct link to Add a variant" title="Direct link to Add a variant" translate="no">​</a></h3>
+<ol>
+<li class="">
+<p>Open <strong>Monetization › Paywall tests</strong> and click <strong>New variant</strong>.</p>
+</li>
+<li class="">
+<p>Fill in the fields. Anything left empty stays as on the default paywall.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Field</th><th>Effect</th><th>Default</th></tr></thead><tbody><tr><td><strong>Name</strong></td><td>Only you see it, e.g. &quot;Yearly first&quot; (up to 80 characters).</td><td>Required</td></tr><tr><td><strong>Traffic share (%)</strong></td><td>Share of accounts that see this variant, 0 to 100. The rest of 100% see the default paywall.</td><td>—</td></tr><tr><td><strong>Running</strong></td><td>Off keeps the variant and its results without showing it.</td><td>—</td></tr><tr><td><strong>Headline</strong></td><td>Replaces &quot;Unlock Premium&quot; (one tab per language, up to 80 characters).</td><td>Empty: keeps it</td></tr><tr><td><strong>Subtitle</strong></td><td>Replaces the line under the headline when the paywall opens without a reason, e.g. from Profile (up to 160 characters).</td><td>Empty: keeps it</td></tr><tr><td><strong>Plan shown first</strong></td><td>Moves a plan to the front of the plan list.</td><td>As set in Plans</td></tr><tr><td><strong>Highlighted plan</strong></td><td>Preselected and marked; replaces the plan highlighted in Plans.</td><td>As set in Plans</td></tr></tbody></table>
+</li>
+<li class="">
+<p>Click <strong>Add variant</strong>.</p>
+<p>✅ <strong>Result:</strong> &quot;Variant added.&quot; The variant appears in the list with <strong>On</strong>, and accounts in its share see it the next time they open the paywall.</p>
+</li>
+</ol>
+<p><img decoding="async" loading="lazy" alt="New paywall variant form" src="../../../assets/images/admin-paywall-test-form-5a5e0c6f0911d3bc164d26aedc2b226a.png" width="1440" height="900" class="img_ev3q"></p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="paywall-results">Read the results<a href="#paywall-results" class="hash-link" aria-label="Direct link to Read the results" title="Direct link to Read the results" translate="no">​</a></h3>
+<p>The list shows the <strong>Default paywall (control)</strong> and each variant with:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Column</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>Traffic</strong></td><td>Its share of accounts. The control gets what the running variants leave of 100%.</td></tr><tr><td><strong>Saw it</strong></td><td>Accounts that opened that paywall (a view is counted once per account per hour).</td></tr><tr><td><strong>Bought after</strong></td><td>Of those, accounts that bought in a store after seeing it.</td></tr><tr><td><strong>Conversion</strong></td><td>Bought after ÷ Saw it.</td></tr></tbody></table>
+<p>Give a test a few hundred views per variant before you trust a difference. If the running variants add up to more than 100%, a warning appears and the last ones get fewer accounts than set: lower their shares.</p>
+<div class="theme-admonition theme-admonition-warning admonition_xJq3 alert alert--warning"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8.893 1.5c-.183-.31-.52-.5-.887-.5s-.703.19-.886.5L.138 13.499a.98.98 0 0 0 0 1.001c.193.31.53.501.886.501h13.964c.367 0 .704-.19.877-.5a1.03 1.03 0 0 0 .01-1.002L8.893 1.5zm.133 11.497H6.987v-2.003h2.039v2.003zm0-3.004H6.987V5.987h2.039v4.006z"></path></svg></span>Deleting a variant deletes its results</div><div class="admonitionContent_BuS1"><p><strong>Delete</strong> sends its accounts back to the default paywall and <strong>deletes its results</strong> too (otherwise its views would count for the control). To stop a test but keep its numbers, switch <strong>Running</strong> off instead.</p></div></div>
+<p><strong>What the user sees:</strong> the paywall with the variant&#x27;s headline, subtitle, plan order and highlighted plan. Nothing tells them they are in a test.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="winback-offers">Win-back offers<a href="#winback-offers" class="hash-link" aria-label="Direct link to Win-back offers" title="Direct link to Win-back offers" translate="no">​</a></h2>
+<p>A discount on the paywall for people whose store subscription ended recently. The store sets the price and length of the discount; here you choose who sees it and what the paywall says.</p>
+<p><img decoding="async" loading="lazy" alt="Monetization › Win-back offers" src="../../../assets/images/admin-winback-offers-84353b84eb3cdd75fc96c8f2595d104c.png" width="1440" height="900" class="img_ev3q"></p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="winback-stores">1. Create the offer in the stores<a href="#winback-stores" class="hash-link" aria-label="Direct link to 1. Create the offer in the stores" title="Direct link to 1. Create the offer in the stores" translate="no">​</a></h3>
+<ul>
+<li class="">
+<p><strong>Google Play:</strong> Play Console › your subscription › the <strong>base plan</strong> › <strong>Add offer</strong>. Use a <strong>developer-determined</strong> offer, so Play shows it only to people the app asks for. Note its <strong>offer id</strong>, e.g. <code>winback-50</code>.</p>
+</li>
+<li class="">
+<p><strong>App Store:</strong> in App Store Connect, on the plan&#x27;s subscription, create either:</p>
+<ul>
+<li class="">a <strong>promotional offer</strong>: your server signs it, so it needs the In-App Purchase key in <strong>Settings › Store &amp; billing</strong> (see <a class="" href="app-store-billing.html">App Store subscriptions</a>); or</li>
+<li class="">a <strong>win-back offer</strong>: Apple decides who may get it; no key needed.</li>
+</ul>
+<p>Note the offer&#x27;s <strong>reference id</strong>.</p>
+</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="winback-admin">2. Add it in the admin<a href="#winback-admin" class="hash-link" aria-label="Direct link to 2. Add it in the admin" title="Direct link to 2. Add it in the admin" translate="no">​</a></h3>
+<ol>
+<li class="">
+<p>Open <strong>Monetization › Win-back offers</strong> and click <strong>New offer</strong>.</p>
+</li>
+<li class="">
+<p>Fill in:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Field</th><th>Effect</th><th>Default</th></tr></thead><tbody><tr><td><strong>Name</strong></td><td>Only you see it.</td><td>Required</td></tr><tr><td><strong>Plan</strong></td><td>A subscription plan; the offer must belong to its store product.</td><td>Required</td></tr><tr><td><strong>Subscription ended in the last … days</strong></td><td>People with no Premium now whose store subscription ended (expired, revoked or on hold) within this many days, 1 to 365.</td><td>Required</td></tr><tr><td><strong>Live</strong></td><td>Off: the paywall doesn&#x27;t show it.</td><td>—</td></tr><tr><td><strong>Google Play offer id</strong></td><td>The offer id on the plan&#x27;s base plan (lowercase letters, digits and dashes).</td><td>Empty: not offered on Android</td></tr><tr><td><strong>App Store offer id</strong></td><td>The offer&#x27;s reference id in App Store Connect.</td><td>Empty: not offered on iOS</td></tr><tr><td><strong>App Store offer type</strong></td><td><strong>Promotional offer (signed by this server)</strong> or <strong>Win-back offer (Apple decides who)</strong>.</td><td>—</td></tr><tr><td><strong>Headline</strong></td><td>The paywall text, e.g. &quot;We miss you: 50% off for 3 months&quot; (one tab per language, up to 80 characters).</td><td>Required</td></tr><tr><td><strong>Text</strong></td><td>Optional line under it (up to 200 characters).</td><td>Empty</td></tr></tbody></table>
+<p>Fill in at least one store offer id.</p>
+</li>
+<li class="">
+<p>Click <strong>Add offer</strong>.</p>
+<p>✅ <strong>Result:</strong> the offer appears in the list with &quot;Ended in the last <em>N</em> days&quot;, its stores and <strong>On</strong>.</p>
+</li>
+</ol>
+<p>If an offer uses an App Store promotional offer and no In-App Purchase key is saved, the list shows &quot;App Store promotional offers need your In-App Purchase key&quot;. Google Play offers and Apple&#x27;s own win-back offers work without it.</p>
+<p>Only the first live offer that fits someone is shown (oldest first). Deleting an offer stops the paywall from showing it; the store offer itself stays.</p>
+<p><strong>What the user sees:</strong> when they open the paywall, a <strong>Welcome back offer</strong> card above the plans with your headline and text, and <strong>Claim offer</strong>. It buys the plan with the store&#x27;s discount. If the store can&#x27;t give the offer (for example no signature could be made), the app says &quot;This offer isn&#x27;t available right now. You can still pick a plan below.&quot;</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="csv-exports">CSV exports<a href="#csv-exports" class="hash-link" aria-label="Direct link to CSV exports" title="Direct link to CSV exports" translate="no">​</a></h2>
+<p>Two lists have an <strong>Export CSV</strong> button in the page header. The file has the same search, filters and sort as the page, and every row, not just the page you see.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Page</th><th>File</th><th>Columns</th></tr></thead><tbody><tr><td><strong>Users</strong></td><td><code>habbitie-users-&lt;date&gt;.csv</code></td><td>id, name, email, role, sign_in, email_verified, premium, banned, language, joined, last_active</td></tr><tr><td><strong>Monetization › Purchases</strong></td><td><code>habbitie-purchases-&lt;date&gt;.csv</code></td><td>id, user_id, email, store, product_id, plan, status, environment, purchased, expires</td></tr></tbody></table>
+<p>The buttons need <strong>Download the users CSV</strong> and <strong>Download the purchases CSV</strong> (super-admins by default; see <a class="" href="admins-and-roles.html">Admins &amp; roles</a>). The demo login can&#x27;t download them.</p>
+<p>To export a single user&#x27;s habits and check-ins, open the user and click <strong>Export data</strong> (a JSON file in the app&#x27;s backup format).</p></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="engagement.html"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Engagement: messages, push audiences and ratings</div></a><a class="pagination-nav__link pagination-nav__link--next" href="insights.html"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">Insights: revenue and retention</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#plans" class="table-of-contents__link toc-highlight">Plan name, badge and trial length</a><ul><li><a href="#plan-trial" class="table-of-contents__link toc-highlight">How the trial shows</a></li></ul></li><li><a href="#paywall-tests" class="table-of-contents__link toc-highlight">Paywall tests</a><ul><li><a href="#add-variant" class="table-of-contents__link toc-highlight">Add a variant</a></li><li><a href="#paywall-results" class="table-of-contents__link toc-highlight">Read the results</a></li></ul></li><li><a href="#winback-offers" class="table-of-contents__link toc-highlight">Win-back offers</a><ul><li><a href="#winback-stores" class="table-of-contents__link toc-highlight">1. Create the offer in the stores</a></li><li><a href="#winback-admin" class="table-of-contents__link toc-highlight">2. Add it in the admin</a></li></ul></li><li><a href="#csv-exports" class="table-of-contents__link toc-highlight">CSV exports</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Documentation</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="../../introduction.html">Introduction</a></li><li class="footer__item"><a class="footer__link-item" href="../installation/prerequisites.html">Install the admin</a></li><li class="footer__item"><a class="footer__link-item" href="../../app-setup/setup/prerequisites.html">Set up the app</a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Help</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="../../faqs.html">FAQs</a></li><li class="footer__item"><a class="footer__link-item" href="../../support.html">Support</a></li><li class="footer__item"><a href="https://codecanyon.net/downloads" target="_blank" rel="noopener noreferrer" class="footer__link-item">Rate Habbitie<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">WRTeam</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://wrteam.in" target="_blank" rel="noopener noreferrer" class="footer__link-item">Website<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://marketplace.wrteam.in" target="_blank" rel="noopener noreferrer" class="footer__link-item">Marketplace<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2026 WRTeam. Habbitie v1.0.0.</div></div></div></footer></div>
+</body>
+</html>
